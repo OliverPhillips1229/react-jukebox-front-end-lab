@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+body {
+  font-family: 'Orbitron', Arial, sans-serif;
+  background: url('https://www.transparenttextures.com/patterns/brick-wall.png'), #b55239;
+  min-height: 100vh;
+  margin: 0;
+  background-size: auto, cover;
+}
+
+.add-track-btn {
+  background: linear-gradient(90deg, #ff00cc 0%, #00ffea 100%);
+  color: #fff;
+  border: 3px solid #fff;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-family: 'Orbitron', Arial, sans-serif;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 16px #ff00cc, 0 0 8px #00ffea;
+  transition: background 0.2s, color 0.2s;
+  text-shadow: 0 0 12px #fff, 2px 2px 0 #222;
+  margin-bottom: 22px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  display: block;
+  outline: 2px solid #00ffea;
+}
+
+.add-track-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+h1 {
+  font-family: 'Orbitron', Arial, sans-serif;
+  font-size: 2.6rem;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 16px #ff00cc, 0 0 32px #00ffea, 2px 2px 0 #222;
+  border-bottom: 6px dashed #00ffea;
+  padding-bottom: 14px;
+}
+
+.track-list {
+  margin-top: 32px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0,188,212,0.10);
+  border: 3px solid #ff69b4;
+}
+
+.track-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.track-list li {
+  margin-bottom: 22px;
+  padding: 14px 0;
+  border-bottom: 2px dotted #00bcd4;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #222;
+  font-family: 'Orbitron', Arial, sans-serif;
+}
+
+.track-list li:last-child {
+  border-bottom: none;
+}
+
+.track-list button {
+  background: linear-gradient(90deg, #ff69b4 0%, #00bcd4 100%);
+  color: #fff;
+  border: 2px solid #222;
+  border-radius: 50px;
+  padding: 8px 18px;
+  margin-left: 10px;
+  font-family: 'Orbitron', Arial, sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  transition: background 0.2s, color 0.2s;
+  text-shadow: 0 0 4px #fff, 2px 2px 0 #222;
+}
+
+.track-list button:hover {
+  background: #222;
+  color: #ff69b4;
+  border: 2px solid #ff69b4;
+}
+
+.track-form {
+  margin-top: 32px;
+  background: #00bcd4;
+  border-radius: 20px;
+  padding: 24px;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(0,188,212,0.18);
+  border: 3px solid #ff69b4;
+}
+
+.track-form label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+  font-family: 'Rock Salt', cursive, Arial, sans-serif;
+}
+
+.track-form input {
+  border-radius: 12px;
+  border: 2px solid #ff69b4;
+  padding: 10px;
+  font-size: 1.1rem;
+  margin-left: 10px;
+  background: #fff0f6;
+  color: #222;
+  font-family: 'Rock Salt', cursive, Arial, sans-serif;
+}
+
+.track-form button {
+  background: linear-gradient(90deg, #ff69b4 0%, #00bcd4 100%);
+  color: #fff;
+  border: 2px solid #222;
+  border-radius: 50px;
+  padding: 8px 18px;
+  margin-right: 10px;
+  font-family: 'Luckiest Guy', cursive, Arial, sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  transition: background 0.2s, color 0.2s;
+  text-shadow: 0 0 4px #fff, 2px 2px 0 #222;
+}
+
+.track-form button:hover {
+  background: #222;
+  color: #00bcd4;
+  border: 2px solid #00bcd4;
+}
+
+.now-playing {
+  margin-top: 40px;
+  background: linear-gradient(90deg, #ff69b4 0%, #00bcd4 100%);
+  border-radius: 20px;
+  padding: 22px;
+  color: #fff;
+  font-size: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,188,212,0.18);
+  font-family: 'Luckiest Guy', 'Rock Salt', cursive, Arial, sans-serif;
+  border: 3px solid #222;
+  text-shadow: 0 0 8px #fff, 2px 2px 0 #222;
+}
+
+body, h1, h2, h3, h4, h5, h6, .add-track-btn, .track-list, .track-list li, .track-form, .track-form label, .track-form input, .track-form button, .now-playing {
+  font-family: 'Orbitron', Arial, sans-serif !important;
+}
